@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://kit.fontawesome.com/6f94e641d0.js" crossorigin="anonymous"></script>
+</head>
+<body>
+    <div class="starfield"></div>
+
+    <div id="header">
+        <div class="stars-bg"></div> <!-- ✨ Star layer added here -->
+        <div class="profile-circle"></div>
+      
+        <div class="container">
+          <nav>
+            <img src="Images/Saba_l2-removebg-preview.png" class="logo">
+            <ul id="sidemenu">
+              <li><a href="#header">Home</a></li>
+              <li><a href="#about">About</a></li>
+              <li><a href="#services">Service</a></li>
+              <li><a href="#portfolio">Portfolio</a></li>
+              <li><a href="#contact">Contact</a></li>
+              <i class="fa-solid fa-xmark" onclick="closemenu()"></i>
+            </ul>
+            <i class="fa-solid fa-bars" onclick="openmenu()"></i>
+          </nav>
+          <div class="header-text">
+            <p>Cloud girl ☁️ + Web wizard ✨</p>
+            <h1>Hi, I am <span>Saba Farhin</span> :)</h1>
+            <p>who <span class="highlight-love">loves</span> to turn ideas into pixels.</p>
+          </div>
+        </div>
+      </div>
+      
+    <!-- ----------------------about--------------------- -->
+    <div id="about">
+        <div class="container">
+            <div class="row">
+                <div class="about-col-1">
+                    <img src="Images/about-pic.png" alt="">
+                </div>
+                <div class="about-col-2">
+                    <h1 class="sub-title"> <span >About </span> Me</h1>
+                    <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. At deleniti ab doloribus assumenda nesciunt odit tempora, labore necessitatibus tenetur alias, unde praesentium eum id, enim numquam perferendis animi ea.</p>
+                    
+                    <div class="tab-titles">
+                        <p class="tab-links active-link" onclick="opentab('skills')">Skills</p>
+                        <p class="tab-links" onclick="opentab('experience')">Experience </p>
+                        <p class="tab-links" onclick="opentab('education')">Education</p>
+                    </div>
+                    <div class="tab-contents active-tab" id="skills">
+                        <ul>
+                           
+                            <li><span>web dev</span><br>Designig Website</li></li>
+                            <li><span>Cloud</span><br>Cloud serivces</li>
+                        </ul>
+                    </div>
+                    <div class="tab-contents" id="experience">
+                        <ul>
+                            <li><span>2025 - May</span><br>Packaged App Developer Associate at Accenture</li>
+                            <li><span>2025 - July </span><br>Cloud Intern ar CoreX Technologies </li>
+                            
+                        </ul>
+                    </div>
+                    <div class="tab-contents" id="education">
+                        <ul>
+                            <li><span>Bsc Computer Science</span><br> Aditya Degree College - 87%</li>
+                            <li><span>12th CBSE </span><br> KV - 90% </li>
+                            <li><span>10th CBSE</span><br>KV - 87%</li>
+                        </ul>
+                    </div>
+                    
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- -----------------services-------------------- -->
+    <div id="services">
+        <div class="container">
+            <h1 class="sub-title">My <span>Service</span> 🛠️ </h1>
+            <div class="services-list">
+                <div>
+                    <i class="fa-solid fa-code"></i>
+                  <h2>Web Design</h2>
+                  <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.Lorem ipsum dolor sit amet consectetur adipisicing elit</p>
+                  <a href="#">Learn More</a>
+                </div>
+              
+                <div>
+                    <i class="fa-solid fa-cloud"></i>
+                  <h2>Cloud Services</h2>
+                  <p>Quasi quae dolorem libero minus molestiae officiis.Lorem ipsum dolor sit amet consectetur adipisicing elit</p>
+                  <a href="#">Learn More</a>
+                </div>
+              
+                <div>
+                    <i class="fa-solid fa-crop-simple"></i>
+                  <h2>UI/UX Design</h2>
+                  <p>Quibusdam dolore exercitationem voluptatum architecto esse nihil.Lorem ipsum dolor sit amet consectetur adipisicing elit</p>
+                  <a href="#">Learn More</a>
+                </div>
+              </div>
+              
+
+        </div>
+    </div>
+
+<!-- -----------------portfolio------------------- -->
+ <div id="portfolio">
+    <div class="container">
+      <h1 class="sub-title">My <span>Work</span> </h1>
+      <div class="work-list">
+        <div class="work">
+          <img src="Images/work -1.png" >
+          <div class="layer">
+            <h3>Social Media APP</h3>
+            <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Ullam, aspernatur.</p>
+            <a href="https://weather-app-is-here.netlify.app/"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+          </div>
+        </div>
+        <div class="work">
+          <img src="Images/work-2.png" >
+          <div class="layer">
+            <h3>Social Media APP</h3>
+            <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Ullam, aspernatur.</p>
+            <a href="https://simon-says-is-here.netlify.app/"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+          </div>
+        </div>
+        <div class="work">
+          <img src="Images/work-3.png" >
+          <div class="layer">
+            <h3>Social Media APP</h3>
+            <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Ullam, aspernatur.</p>
+            <a href="https://todo1234-app.netlify.app/"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+          </div>
+        </div>
+      </div>
+      <a href="" class="btn">See More! </a>
+    </div>
+ </div>
+<!-- ----------------------contact------------>
+ <div id="contact">
+    <div class="container">
+      <div class="row">
+        <div class="contact-left">
+          <h1 class="sub-title"> <span>Contact</span> Me</h1>
+          <p> <i class="fa-solid fa-paper-plane"></i>sabafarhin24@gmail.com</p>
+          <div class="social-icons">
+            <a href="https://www.instagram.com/"><i class="fa-brands fa-instagram"></i></a>
+            <a href="www.linkedin.com/in/saba-farhin04"><i class="fa-brands fa-linkedin"></i></a>
+            <a href="https://x.com/?lang=en"><i class="fa-brands fa-twitter"></i></a>
+          </div>
+          <a href="Images/resume 2.0.pdf"  class="btn btn2">Download my CV </a>
+        </div>
+        <div class="contact-right">
+          <form method="POST" action="https://api.web3forms.com/submit">
+
+            <input type="hidden" name="access_key" value="df7d73cc-d3f1-4736-a540-4717521bb057">
+
+            <input type="text" name="Name" placeholder="Your Name !" required name="name">
+            <input type="email" name="Email" placeholder="Your Email !" required name="email">
+            <textarea name="Message" rows="6" placeholder="Your Message :)" required name="message"></textarea>
+            <button type="submit" class="btn btn2">Submit</button>
+          </form>
+        </div>
+      </div>
+    </div>
+    <div class="copyright">
+      <p>copyright &copy; saba Made with <i class="fa-solid fa-heart"></i>
+      </p>
+    </div>
+ </div>
+
+
+<script>
+    
+  const starsBg = document.querySelector('.stars-bg');
+  const starCount = 100;
+
+  for (let i = 0; i < starCount; i++) {
+    const star = document.createElement('div');
+    const size = Math.random() * 2 + 1 + 'px';
+    star.classList.add('star');
+    star.style.width = size;
+    star.style.height = size;
+    star.style.top = Math.random() * 100 + '%';
+    star.style.left = Math.random() * 100 + '%';
+    star.style.opacity = Math.random();
+    starsBg.appendChild(star);
+  }
+
+
+    // ---------------
+  const starfield = document.querySelector('.starfield');
+  const totalStars = 300; // You can increase this for more density
+
+  for (let i = 0; i < totalStars; i++) {
+    const star = document.createElement('div');
+    const size = Math.random() * 2 + 1 + 'px';
+    star.classList.add('star');
+    star.style.width = size;
+    star.style.height = size;
+    star.style.top = Math.random() * 100 + 'vh';
+    star.style.left = Math.random() * 100 + 'vw';
+    star.style.opacity = Math.random();
+    starfield.appendChild(star);
+  }
+
+
+
+    var tablinks = document.getElementsByClassName("tab-links");
+    var tabcontents = document.getElementsByClassName("tab-contents");
+
+    function opentab(tabname){
+        for(tablink of tablinks){
+            tablink.classList.remove("active-link");
+        }
+        for(tabcontent of tabcontents){
+            tabcontent.classList.remove("active-tab");
+        }
+        event.currentTarget.classList.add("active-link");
+        document.getElementById(tabname).classList.add("active-tab");
+    }
+
+</script>
+<script>
+  var sidemenu = document.getElementById("sidemenu");
+
+  function openmenu(){
+    sidemenu.style.right="0";
+  }
+  function closemenu(){
+    sidemenu.style.right="-200px";
+  }
+</script>
+</body>
+</html>
